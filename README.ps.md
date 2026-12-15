@@ -6,19 +6,19 @@
 
 یو عام او وړیا API چې د هجري لمریز کالنۍ د **میاشتو، د اونۍ د ورځو او فصلونو** نومونه په **دري، پښتو او انګلیسي** وړاندې کوي، د ورځو شمېر او د میلادي کالنۍ سره د نږدې پرتلې سره.
 
-دا پروژه د [دري ټولنې (Dari Community)](https://github.com/Dari-Community) د خلاصو معلوماتو برخه ده. معلومات د ثابتو فایلونو په توګه د GitHub Pages له لارې وړاندې کېږي؛ نو د API کلیدي، نوملیکنې یا ځانګړي سرور اړتیا نشته.
+دا پروژه د [لعل کمیونټي (Laal Community)](https://github.com/Laal-Community) د خلاصو معلوماتو برخه ده. معلومات د ثابتو فایلونو په توګه د GitHub Pages له لارې وړاندې کېږي؛ نو د API کلیدي، نوملیکنې یا ځانګړي سرور اړتیا نشته.
 
 ## معلوماتو ته لاسرسی
 
-- د لټون او معلوماتو د ترلاسه کولو پاڼه: <https://dari-community.github.io/dataset-solar-hijri-calendar/>
-- عام API (بشپړ JSON): <https://dari-community.github.io/dataset-solar-hijri-calendar/api/solar-hijri-calendar>
+- د لټون او معلوماتو د ترلاسه کولو پاڼه: <https://laal-community.github.io/dataset-solar-hijri-calendar/>
+- عام API (بشپړ JSON): <https://laal-community.github.io/dataset-solar-hijri-calendar/api/solar-hijri-calendar>
 
 ```bash
-curl -L "https://dari-community.github.io/dataset-solar-hijri-calendar/api/solar-hijri-calendar"
+curl -L "https://laal-community.github.io/dataset-solar-hijri-calendar/api/solar-hijri-calendar"
 ```
 
 ```js
-const response = await fetch("https://dari-community.github.io/dataset-solar-hijri-calendar/api/solar-hijri-calendar");
+const response = await fetch("https://laal-community.github.io/dataset-solar-hijri-calendar/api/solar-hijri-calendar");
 const data = await response.json();
 const months = data.entries.filter((e) => e.type === "month");
 console.log(months.map((m) => m.name.ps));
